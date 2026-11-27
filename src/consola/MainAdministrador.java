@@ -5,10 +5,19 @@ import static consola.InputHandler.readString;
 
 import java.time.LocalDate;
 import java.util.Scanner;
+import utilidades.persistencia.PersistenciaClub;
 import usuarios.Usuario;
 import usuarios.tipos.empleados.Administrador;
 
 public class MainAdministrador extends MainBase {
+
+    public MainAdministrador() {
+        super();
+    }
+
+    MainAdministrador(PersistenciaClub persistencia) {
+        super(persistencia);
+    }
 
     @Override
     protected boolean prepararAcceso() {

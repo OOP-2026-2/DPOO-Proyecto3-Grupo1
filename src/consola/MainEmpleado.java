@@ -1,10 +1,19 @@
 package consola;
 
 import java.util.Scanner;
+import utilidades.persistencia.PersistenciaClub;
 import usuarios.Usuario;
 import usuarios.tipos.Empleado;
 
 public class MainEmpleado extends MainBase {
+
+    public MainEmpleado() {
+        super();
+    }
+
+    MainEmpleado(PersistenciaClub persistencia) {
+        super(persistencia);
+    }
 
     @Override
     protected boolean prepararAcceso() {

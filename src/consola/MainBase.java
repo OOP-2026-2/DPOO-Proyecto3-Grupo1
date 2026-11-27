@@ -13,8 +13,12 @@ public abstract class MainBase {
     protected final PersistenciaClub persistencia;
 
     protected MainBase() {
+        this(new PersistenciaClub());
+    }
+
+    protected MainBase(PersistenciaClub persistencia) {
         club = new ClubDeportivo();
-        persistencia = new PersistenciaClub();
+        this.persistencia = persistencia;
     }
 
     public void ejecutar() {
