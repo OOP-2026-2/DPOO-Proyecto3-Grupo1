@@ -6,10 +6,9 @@ out/
 
 ### Eclipse ###
 .apt_generated
-.classpath
 .factorypath
-.project
-.settings
+.settings/*
+!.settings/org.eclipse.core.resources.prefs
 .springBeans
 .sts4-cache
 bin/
@@ -32,3 +31,7 @@ bin/
 /datos/
 
 target/
+.idea/
+*.iml
+*.eml
+*.userlibraries
